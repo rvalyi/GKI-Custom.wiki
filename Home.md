@@ -19,6 +19,8 @@ By looking at the history of some of the different files, I could see that some 
 https://github.com/aosp-mirror/kernel_common/commit/0e5b29019b9f08dbed542252ae514682311bfb8c#diff-cc1a82129952a910fdc4292448c2a097a2ba538bebefcf3c06381e45639ae73e
 or https://github.com/aosp-mirror/kernel_common/commit/cc960d6cc5cd48687ca1ed32b72de9da1a9c6128#diff-fbc180d759d8168ab6b2d1fdec6c86cac321f1625d54571afaf6d1fc3fbd3d9cR551
 
+Other diffs seems to be really Samsung own stuff. See on the in the sidebar on the right to find out chatGPT about some of the diffs (there are dozens if not hundreds of such diffs).
+
 
 open questions:
 
